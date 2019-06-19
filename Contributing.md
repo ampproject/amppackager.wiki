@@ -33,9 +33,9 @@ If you need to add or upgrade dependencies, AMP Packager uses
 
 ## What merge type?
 
- * For a normal PR, use squash and merge.
- * For a Sync from Google, use rebase and merge.
- * For a snapshot from `master` to `releases`, use a merge commit.
+ * For a normal PR, squash and merge.
+ * For a Sync from Google, rebase and merge.
+ * For a snapshot from `master` to `releases`, create a merge commit.
 
 ## Suggestions for contributions
 
