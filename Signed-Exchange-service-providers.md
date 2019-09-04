@@ -1,0 +1,3 @@
+As an alternative to running AMP Packager, the following service providers can enable Signed Exchanges for your domain with much less setup and maintenance:
+
+ * [Cloudflare AMP Real URL](https://www.cloudflare.com/website-optimization/amp-real-url/): Cloudflare is one of the world’s largest networks. Today, businesses, non-profits, bloggers, and anyone with an Internet presence boast faster, more secure websites and apps thanks to Cloudflare.
