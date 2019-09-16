@@ -29,7 +29,7 @@ only). They add risk by bringing in code of unknown provenance, and bloat the
 binary.
 
 If you need to add or upgrade dependencies, AMP Packager uses
-[dep](https://golang.github.io/dep/).
+[go modules](https://github.com/golang/go/wiki/Modules). Please run "go mod tidy" followed by "go mod vendor" whenever you update dependencies.
 
 ## What merge type?
 
