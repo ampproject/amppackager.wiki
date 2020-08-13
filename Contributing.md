@@ -37,6 +37,10 @@ If you need to add or upgrade dependencies, AMP Packager uses
  * For a Sync from Google, rebase and merge.
  * For a snapshot from `master` to `releases`, create a merge commit.
 
+## Working on transformers
+
+Anything in the `transformers/`, `internal/url/`, and `cmd/transform/` directory has a Google repo as its "source of truth", meaning changes have to be made there and then synced out to GitHub. We welcome PRs against this code, but reviewers should not merge the PR, but rather patch it internally. Any PRs that include changes both inside and outside these directories should be split in two (and therefore the internal half needs to be backwards-compatible).
+
 ## Suggestions for contributions
 
 Take a look at [good first
