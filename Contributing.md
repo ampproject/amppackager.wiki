@@ -1,8 +1,13 @@
 
 ## Cloning the repository
 
-When cloning, use `git clone -b master`; the default branch is `releases` which
-is not meant for developing against.
+When cloning, use `git clone -b main`; this is the development branch, as
+opposed to the default branch `releases`.
+
+A member of [wg-caching](https://github.com/ampproject/wg-caching) will merge
+`main` into `releases` every ~2 months after integration testing (with the AMP
+validator and with Google-internal SXG validation code). If the change is urgent,
+it can be cherry-picked.
 
 ## Running a development server
 
